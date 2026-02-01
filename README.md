@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi 👋, I'm Nikhil Raghav 
 
-<!--
-**nikhilraghav77/nikhilraghav77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech AI Student | Aspiring ML & Software Developer  
+💻 Skills: **Java | Python | AI & ML | Chatbot Development | Data Structures | SQL**  
+🌱 Currently learning: **AWS Machine Learning, Advanced Algorithms**  
+📫 Contact me: [nikhilraghav7830@gmail.com](mailto:nikhilraghav7830@gmail.com)   
+🔗 LinkedIn: [linkedin.com/in/nikhilraghav77](https://www.linkedin.com/in/nikhilraghav77)  
+🌐 GitHub: [github.com/nikhilraghav77](https://github.com/nikhilraghav77)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 Skills & Tools
+
+- **Languages:** Java, Python, C, SQL  
+- **Frameworks & Tools:** IntelliJ IDEA, PyCharm, Git & GitHub, AWS ML  
+- **Concepts:** Object-Oriented Programming, Data Structures, AI & Machine Learning, Chatbot Development
+
+## ✨  
+
+- I enjoy creating AI projects that solve real-world problems.     
+
