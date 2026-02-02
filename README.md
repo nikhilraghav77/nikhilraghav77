@@ -2,7 +2,7 @@
 
 🎓 B.Tech AI Student | Aspiring ML & Software Developer  
 💻 Skills: **Java | Python | AI & ML | Chatbot Development | Data Structures | SQL**  
-🌱 Currently learning: **AWS Machine Learning, Advanced Algorithms**  
+🌱 Currently learning: **Machine Learning & Deep Learning, Advanced Algorithms**  
 📫 Contact me: [nikhilraghav7830@gmail.com](mailto:nikhilraghav7830@gmail.com)   
 🔗 LinkedIn: [linkedin.com/in/nikhilraghav77](https://www.linkedin.com/in/nikhilraghav77)  
 🌐 GitHub: [github.com/nikhilraghav77](https://github.com/nikhilraghav77)
